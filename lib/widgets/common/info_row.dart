@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../theme/app_color.dart';
+import '../../theme/app_color.dart';
 
 /// 信息行组件
 /// 用于显示键值对信息，常用于详情页面

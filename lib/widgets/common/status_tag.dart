@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../theme/app_color.dart';
+import '../../theme/app_color.dart';
 
 enum TagSize { small, medium, large }
 

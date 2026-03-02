@@ -181,16 +181,3 @@ Provider.of<ThemeProvider>(context).toggleTheme();
 3. 部分功能待实现，已用 TODO 标记
 4. 图标使用 Material Icons
 5. 主要适配 Android 平台，Web 平台作为辅助
-
-## 从 uniapp 迁移的主要变化
-
-- 使用 Flutter Widget 替代 Vue 组件
-- 使用 Provider 替代 Pinia
-- 使用 go_router 替代 uni-app 路由
-- 使用 Material Design 组件库
-- 使用 Dart 语言替代 TypeScript
-- 使用 flutter_screenutil 替代 uniapp 的 rpx 单位
-
-## License
-
-MIT

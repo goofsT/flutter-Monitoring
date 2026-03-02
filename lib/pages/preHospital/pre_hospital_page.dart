@@ -1,10 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
-import 'package:intl/intl.dart';
 import '../../models/patient_model.dart';
-import '../../providers/theme_provider.dart';
-import 'package:provider/provider.dart';
-import '../../widgets/custom_app_bar.dart';
+import '../../widgets/common/custom_app_bar.dart';
 
 class PreHospitalPage extends StatefulWidget {
   const PreHospitalPage({super.key});
@@ -14,9 +11,6 @@ class PreHospitalPage extends StatefulWidget {
 }
 
 class _PreHospPageState extends State<PreHospitalPage> {
-  String _activeTab = 'in';
-  String _currentTime = '';
-
   final List<PatientModel> _patients = [
     PatientModel(
       id: '1',
@@ -75,19 +69,6 @@ class _PreHospPageState extends State<PreHospitalPage> {
     ),
   ];
 
-  @override
-  void initState() {
-    super.initState();
-    _updateTime();
-  }
-
-  void _updateTime() {
-    setState(() {
-      final now = DateTime.now();
-      _currentTime = DateFormat('MM-dd HH:mm').format(now);
-    });
-  }
-
   Color _getStatusColor(String statusText) {
     switch (statusText) {
       case '卒中':
@@ -141,7 +122,7 @@ class _PreHospPageState extends State<PreHospitalPage> {
       margin: const EdgeInsets.only(bottom: 16),
       child: InkWell(
         onTap: () {
-          // context.push('/patient/detail/${patient.id}');
+          context.push('/monitoring/${patient.id}');
         },
         borderRadius: BorderRadius.circular(15),
         child: Padding(

@@ -4,7 +4,7 @@ import 'package:intl/intl.dart';
 import '../../models/patient_model.dart';
 import '../../providers/theme_provider.dart';
 import 'package:provider/provider.dart';
-import '../../widgets/custom_app_bar.dart';
+import '../../widgets/common/custom_app_bar.dart';
 
 class GreenPage extends StatefulWidget {
   const GreenPage({super.key});

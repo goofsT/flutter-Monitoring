@@ -7,8 +7,9 @@ import '../pages/me/patient_manage_page.dart';
 import '../pages/patient/patient_detail_page.dart';
 import '../pages/patient/patient_timeline_page.dart';
 import '../pages/login/login_page.dart';
-import '../widgets/main_scaffold.dart';
+import '../widgets/layout/main_scaffold.dart';
 import '../pages/preHospital/pre_hospital_page.dart';
+import '../pages/monitoring/monitoring_page.dart';
 
 final GoRouter router = GoRouter(
   initialLocation: '/preHospital',
@@ -80,6 +81,15 @@ final GoRouter router = GoRouter(
     GoRoute(
       path: '/me/patient-manage',
       builder: (context, state) => const PatientManagePage(),
+    ),
+    
+    // 患者监护页
+    GoRoute(
+      path: '/monitoring/:patientId',
+      builder: (context, state) {
+        final patientId = state.pathParameters['patientId'] ?? '';
+        return MonitoringPage(patientId: patientId);
+      },
     ),
   ],
 );

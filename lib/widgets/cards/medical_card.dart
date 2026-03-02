@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../theme/app_color.dart';
+import '../../theme/app_color.dart';
 
 /// 医疗卡片组件
 /// 基于医疗规范设计，支持渐变背景和多种布局

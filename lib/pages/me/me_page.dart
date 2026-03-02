@@ -3,8 +3,8 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import '../../providers/theme_provider.dart';
-import '../../widgets/custom_app_bar.dart';
-import '../../widgets/medical_card.dart';
+import '../../widgets/common/custom_app_bar.dart';
+import '../../widgets/cards/medical_card.dart';
 import '../../theme/app_color.dart';
 
 class MePage extends StatelessWidget {
