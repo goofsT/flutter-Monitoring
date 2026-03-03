@@ -15,16 +15,12 @@ class _MainScaffoldState extends State<MainScaffold> {
   
   final List<BottomNavigationBarItem> _items = const [
     BottomNavigationBarItem(
-      icon: Icon(Icons.airport_shuttle),
-      label: '院前',
+      icon: Icon(Icons.monitor_heart),
+      label: '监护',
     ),
     BottomNavigationBarItem(
-      icon: Icon(Icons.local_hospital),
-      label: '院内',
-    ),
-    BottomNavigationBarItem(
-      icon: Icon(Icons.video_chat),
-      label: 'MDT',
+      icon: Icon(Icons.desktop_windows),
+      label: '大屏',
     ),
     BottomNavigationBarItem(
       icon: Icon(Icons.person),
@@ -45,9 +41,6 @@ class _MainScaffoldState extends State<MainScaffold> {
         context.go('/green');
         break;
       case 2:
-        context.go('/mdt');
-        break;
-      case 3:
         context.go('/me');
         break;
     }
@@ -61,10 +54,8 @@ class _MainScaffoldState extends State<MainScaffold> {
       _currentIndex = 1;
     }else if (location.startsWith('/preHospital')) {
       _currentIndex = 0;
-    } else if (location.startsWith('/mdt')) {
+    }else if (location.startsWith('/me')) {
       _currentIndex = 2;
-    } else if (location.startsWith('/me')) {
-      _currentIndex = 3;
     }
     
     return Scaffold(
